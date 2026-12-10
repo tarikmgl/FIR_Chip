@@ -1,0 +1,6 @@
+# LF line endings everywhere (scripts and Makefiles break with CRLF)
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.mp4 binary
